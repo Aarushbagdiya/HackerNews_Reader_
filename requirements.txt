@@ -1,0 +1,5 @@
+requests==2.32.3
+openai>=1.52.0
+flask
+flask-cors
+markdown
